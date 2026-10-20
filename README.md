@@ -1,6 +1,6 @@
 # ಹರೀಶ್
 
-I'm Harish Kulur, an engineer who builds for the web.
+I'm Harish Kulur, an engineering lead. I still write code, now mostly with Claude Code.
 
 I ship something regularly with the help of agents, and I keep a numbered log of it at [hkulur.com](https://hkulur.com). A project, an essay, a fix, a photo from a trip. Small counts. Unfinished doesn't.
 
