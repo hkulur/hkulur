@@ -1,17 +1,11 @@
+# ಹರೀಶ್
 
+I'm Harish Kulur, an engineer who builds for the web.
 
-## Namaste 🙏 / Tjena! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+I ship something regularly with the help of agents, and I keep a numbered log of it at [hkulur.com](https://hkulur.com). A project, an essay, a fix, a photo from a trip. Small counts. Unfinished doesn't.
 
-I am Harish, a Frontend engineer, who likes to build seamless user-experiences on web. I also take a keen-interest in web performance.
+I don't only write about code. Health, nutrition, history, investing, sports, cinema: anything under the sun is fair game.
 
-My areas of interest are:
-
-- 🔭 I’m currently working on : all things frontend (JS, TS, React, CSS, Next.js) - Lead Frontend [@comeon-group](https://wearecomeon.com/)
-- 📫 You can reach me : kulur.harish@gmail.com
-- ⚡ Fun fact : I enjoy running, travelling and cooking  🌱
-
- [Twitter](https://twitter.com/hkulur) | 
- [LinkedIn](https://linkedin.com/in/harishkulur) | 
- [Website](https://hkulur.com) | 
-
-![](https://img.shields.io/github/followers/hkulur?label=follow&logo=github&style=flat-square)
+- Log: [hkulur.com](https://hkulur.com) · [RSS](https://hkulur.com/rss.xml)
+- Source: [hkulur/hkulur.com](https://github.com/hkulur/hkulur.com)
+- Elsewhere: [LinkedIn](https://www.linkedin.com/in/harishkulur/) · [X](https://x.com/hkulur)
